@@ -1,0 +1,36 @@
+# DeskDive-Voice example configuration (~/.config/deskdive/deskdive.toml)
+# Store API keys privately with: deskdive credential set <name>
+version = 1
+
+[providers.brain]
+kind = "openai-responses"
+endpoint = "https://api.example.com/v1"
+model = "your-vision-model"
+credential_name = "my_api_key"
+reasoning_effort = "low"
+
+[providers.whisper]
+kind = "openai-transcribe"
+endpoint = "http://127.0.0.1:8793/v1"
+model = "whisper-1"
+transcription_language = "ru"
+
+[routing]
+speech = "whisper"
+brain = "brain"
+decide = "local"
+motor = "direct"
+verify = "os"
+
+[control]
+execution_mode = "standard"
+pacing = "standard"
+model_timeout_secs = 60
+action_block_enabled = false
+unknown_text_focus = "block"
+
+[ui]
+locale = "ru"
+hud_style = "pill"
+hud_anchor = "top-right"
+hud_scale = 1.0

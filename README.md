@@ -6,7 +6,11 @@
   <img alt="DeskDive" src="assets/deskdive-logo-light.png" width="300">
 </picture>
 
-# DeskDive
+# DeskDive-Voice
+
+> **OpenAI Skydive on steroids** — fork of [`lymvista/DeskDive`](https://github.com/lymvista/DeskDive) (`v0.4.2`, `MIT OR Apache-2.0`) with a **live neural voice replies addon** (`edge-tts` + automatic Windows mic echo-muting + pinned always-on-top console + optional self-hosted OpenAI-compatible Whisper STT server).
+>
+> **Русский:** **OpenAI Skydive на максималках** — форк [`lymvista/DeskDive`](https://github.com/lymvista/DeskDive) (`v0.4.2`) с надстройкой живых голосовых ответов (`edge-tts`), авто-защитой микрофона от эха и опциональным локальным Whisper-сервером. См. [`voice-addon/README.md`](voice-addon/README.md) и [`docs/i18n/README.ru.md`](docs/i18n/README.ru.md).
 
 **Native Rust open-source desktop control for Linux, macOS, and Windows.**
 **Any model. One ~10–14 MB binary. Instant physical takeover and local confirmation.**
